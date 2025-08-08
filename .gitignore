@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# eslint
+.eslintrc.json
+
+# prettier
+.prettierrc.json
+.prettierignore
+*storybook.log
+storybook-static
+
+# cursor
+.cursor
